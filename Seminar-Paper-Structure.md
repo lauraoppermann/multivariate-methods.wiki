@@ -2,6 +2,10 @@
 
 # Predicting loan defaults. A comparison of several approaches for minimizing costs.  
 
+# Data:
+https://www.kaggle.com/mamtadhaker/lt-vehicle-loan-default-prediction
+(NB: nice to have a look at the already made "notebooks" for that dataset on kaggle. Those have already a lot of plots / results etc... for inspiration)
+
 # Abstract:
 
 In this seminar paper, we will take the perspective of a bank that is in the position of deciding whether it should provide loans to given applicatns . For taking this decision, the bank will try to predict which customers will likely default, and which not. This strategy should help the bank maximize profit, by identifying „good payers“ and „bad payers“. However, it should also take into account the asymmetric error-costs associated with missclassifying them. Indeed, providing a loan to a „bad payer“ will likely be much more costly than not providing a loan to a „good payer“. In this seminar Paper, we will apply and compare several methods to account for these asymmetric error-costs. The final goal will be to propose a well performing strategy for handling asymmetric costs in the given context of credit-card loans. The performance of the two different approaches will be measured by the average weighted error-costs on a final test set.  
